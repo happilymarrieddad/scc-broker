@@ -11,7 +11,7 @@
     "url": "https://github.com/SocketCluster/scc-broker.git"
   },
   "dependencies": {
-    "express": "4.13.1",
+    "express": "5.2.1",
     "minimist": "1.2.0",
     "sc-framework-health-check": "~2.0.0",
     "socketcluster": "~10.1.0",
